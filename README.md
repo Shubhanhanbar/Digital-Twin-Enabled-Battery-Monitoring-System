@@ -318,3 +318,4 @@ END
 | Database | PostgreSQL + SQLAlchemy |
 | Real-time | WebSockets |
 | Dashboard | React + Recharts |
+# Digital-Twin-Enabled-Battery-Monitoring-System
